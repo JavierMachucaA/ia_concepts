@@ -25,6 +25,8 @@
 | [2 — 🛠️ Harness](../2-harness/README.md) | Local harnesses, permissions, context, models, and 5 config profiles |
 | [3 — ⚙️ Mechanisms](../3-mechanisms/README.md) | Agent loop, tools, MCP, RAG, evals, caching, and more |
 | [4 — 📚 Stacks](../4-stacks/README.md) | pstack, gstack, mstack, Karpathy guidelines, tstack |
+| [5 — 🏭 Software factory](../5-software-factory/README.md) | Autonomy levels, specs, orchestration, verification, and costs |
+| [6 — 🏅 Best practices](../6-best-practices/README.md) | Evidence, glossary, practices by phase, and tool radar |
 
 ## 1. 🤖 What is an LLM (Large Language Model)
 

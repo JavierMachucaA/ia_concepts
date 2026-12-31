@@ -62,11 +62,17 @@ What each harness does by default:
 ```json
 {
   "permissions": {
-    "ask": ["Bash(git push *)"],
-    "deny": ["Read(**/.env)", "Read(**/.env.*)", "Read(**/secrets/**)", "Read(~/.ssh/**)", "Read(~/.aws/**)"]
+    "ask": ["Bash(git push *)", "PowerShell(git push *)"],
+    "deny": [
+      "Read(//**/.env)", "Read(//**/.env.local)", "Read(//**/.env.production)",
+      "Read(**/secrets/**)", "Read(~/.ssh/**)", "Read(~/.aws/**)"
+    ]
   }
 }
 ```
+
+`//**/.env` covers the whole disk; `**/.env` only covers the folder where you started. List each `.env` variant:
+`.env.*` would also block `.env.example`.
 
 **Codex — `~/.codex/config.toml`**
 

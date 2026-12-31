@@ -9,7 +9,9 @@
 [Basic concepts](1-basic%20concepts/README.md) ·
 [Harness](2-harness/README.md) ·
 [Mechanisms](3-mechanisms/README.md) ·
-[Stacks](4-stacks/README.md)
+[Stacks](4-stacks/README.md) ·
+[Software factory](5-software-factory/README.md) ·
+[Best practices](6-best-practices/README.md)
 
 </div>
 
@@ -25,6 +27,8 @@
   - [2. Harness](#2-harness)
   - [3. Mechanisms](#3-mechanisms)
   - [4. Stacks](#4-stacks)
+  - [5. Software factory](#5-software-factory)
+  - [6. Best practices](#6-best-practices)
 - [🔄 How I evaluate a new tool](#-how-i-evaluate-a-new-tool)
 - [🚧 Status](#-status)
 - [📝 Notes](#-notes)
@@ -55,6 +59,7 @@ example or a comparison, not a requirement.
 ```mermaid
 flowchart LR
     A["1. Basic concepts"] --> B["2. Harness"] --> C["3. Mechanisms"] --> D["4. Stacks"]
+    D --> E["5. Software factory"] --> F["6. Best practices"]
 ```
 
 | If you... | Go to |
@@ -63,6 +68,9 @@ flowchart LR
 | want to configure your agent | [Config profiles](2-harness/practice/1-config-profiles.md) |
 | have a specific problem | [Decision guide](3-mechanisms/practice/3-decision-guide.md) |
 | are looking for ready-made skills | [Choosing a stack](4-stacks/practice/2-choosing-a-stack.md) |
+| want agents to do complete tasks | [Minimal factory](5-software-factory/practice/1-minimal-factory.md) |
+| only have 10 minutes | [Practices by phase](6-best-practices/practice/1-practices-by-phase.md) |
+| do not understand a word | [Glossary](6-best-practices/theory/2-glossary.md) |
 
 ## 📁 Modules
 
@@ -105,9 +113,28 @@ Ready-made sets of skills and rules that run on a harness. → [Open module](4-s
 | 📖 **Theory** | [What is a stack](4-stacks/theory/1-what-is-a-stack.md) · [pstack](4-stacks/theory/2-pstack.md) · [gstack](4-stacks/theory/3-gstack.md) · [mstack](4-stacks/theory/4-mstack.md) · [Karpathy guidelines](4-stacks/theory/5-karpathy-guidelines.md) · [tstack and others](4-stacks/theory/6-tstack-and-others.md) · [Comparison](4-stacks/theory/7-comparison.md) · [Compatibility](4-stacks/theory/8-compatibility.md) |
 | 🧪 **Practice** | [Installation](4-stacks/practice/1-installation.md) · [Choosing](4-stacks/practice/2-choosing-a-stack.md) · [Combining](4-stacks/practice/3-combining-stacks.md) · [Checklists](4-stacks/practice/4-checklists.md) |
 
+### 5. Software factory
+
+How to build a system that turns requests into verified software. → [Open module](5-software-factory/README.md)
+
+| Block | Topics |
+|---|---|
+| 📖 **Theory** | [What it is](5-software-factory/theory/1-what-is-a-software-factory.md) · [Autonomy levels](5-software-factory/theory/2-autonomy-levels.md) · [Specifications](5-software-factory/theory/3-specifications.md) · [Orchestration and verification](5-software-factory/theory/4-orchestration-verification.md) · [Risks and costs](5-software-factory/theory/5-risks-and-costs.md) |
+| 🧪 **Practice** | [Minimal factory](5-software-factory/practice/1-minimal-factory.md) · [Templates](5-software-factory/practice/2-templates.md) · [Checklists](5-software-factory/practice/3-checklists.md) |
+
+### 6. Best practices
+
+What works, the evidence behind it, and how to evaluate what is new. → [Open module](6-best-practices/README.md)
+
+| Block | Topics |
+|---|---|
+| 📖 **Theory** | [Evidence](6-best-practices/theory/1-evidence.md) · [Glossary](6-best-practices/theory/2-glossary.md) |
+| 🧪 **Practice** | [Practices by phase](6-best-practices/practice/1-practices-by-phase.md) · [Tool radar](6-best-practices/practice/2-tool-radar.md) |
+
 ## 🔄 How I evaluate a new tool
 
-I look for tools that are light, customizable, and compatible with the models I use.
+I look for tools that are light, customizable, and compatible with the models I use. The complete method is in the
+[Tool radar](6-best-practices/practice/2-tool-radar.md).
 
 ```mermaid
 flowchart LR
@@ -120,7 +147,8 @@ flowchart LR
 
 | Item | Status |
 |---|---|
-| Documentation for the four modules | ✅ Written |
+| Documentation for the six modules | ✅ Written |
+| Building the minimal factory on a real project | ⏳ Pending |
 | Comparing config profiles on a real project | ⏳ Pending |
 | Installing and testing the stacks | ⏳ Pending |
 
