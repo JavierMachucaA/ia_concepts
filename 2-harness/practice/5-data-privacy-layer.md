@@ -118,4 +118,4 @@ Each harness stores conversations on your disk, and they can contain secrets tha
 6. Pi — [Run Pi safely](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/security.md)
 7. Simon Willison — [The lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)
 
-⬅️ Back: [Harness module](../README.md)
+➡️ Next: [Secrets management](6-secrets-management.md)

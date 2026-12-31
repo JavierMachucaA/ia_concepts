@@ -29,6 +29,9 @@ New here? Start with the short definition: [Harness (basic concepts)](../1-basic
 | 3 | [Checklists and audit](practice/3-checklists-audit.md) | Keep it healthy over time |
 | 4 | [Usage audit](practice/4-usage-audit.md) | See what you really use, and give each tool a role |
 | 5 | [Data privacy layer](practice/5-data-privacy-layer.md) | Decide which data goes to which provider |
+| 6 | [Secrets management](practice/6-secrets-management.md) | Keep secrets in a vault, away from the agent |
+| 7 | [Working method](practice/7-working-method.md) | Read less, split the work, and test at the end |
+| 8 | [Bug registry](practice/8-bug-registry.md) | Turn each error into a defense |
 
 ## 🗺️ Reading paths
 
