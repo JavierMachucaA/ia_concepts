@@ -27,6 +27,7 @@
 | [4 — 📚 Stacks](../4-stacks/README.md) | pstack, gstack, mstack, Karpathy guidelines, tstack |
 | [5 — 🏭 Software factory](../5-software-factory/README.md) | Autonomy levels, specs, orchestration, verification, and costs |
 | [6 — 🏅 Best practices](../6-best-practices/README.md) | Evidence, glossary, practices by phase, and tool radar |
+| [7 — 🛰️ Integrations and defense](../7-integrations-defense/README.md) | Monitoring, awareness, AI threats, and incident response |
 
 ## 1. 🤖 What is an LLM (Large Language Model)
 

@@ -11,7 +11,8 @@
 [Mechanisms](3-mechanisms/README.md) ·
 [Stacks](4-stacks/README.md) ·
 [Software factory](5-software-factory/README.md) ·
-[Best practices](6-best-practices/README.md)
+[Best practices](6-best-practices/README.md) ·
+[Integrations and defense](7-integrations-defense/README.md)
 
 </div>
 
@@ -29,6 +30,7 @@
   - [4. Stacks](#4-stacks)
   - [5. Software factory](#5-software-factory)
   - [6. Best practices](#6-best-practices)
+  - [7. Integrations and defense](#7-integrations-and-defense)
 - [🔄 How I evaluate a new tool](#-how-i-evaluate-a-new-tool)
 - [🚧 Status](#-status)
 - [📝 Notes](#-notes)
@@ -59,7 +61,7 @@ example or a comparison, not a requirement.
 ```mermaid
 flowchart LR
     A["1. Basic concepts"] --> B["2. Harness"] --> C["3. Mechanisms"] --> D["4. Stacks"]
-    D --> E["5. Software factory"] --> F["6. Best practices"]
+    D --> E["5. Software factory"] --> F["6. Best practices"] --> G["7. Integrations and defense"]
 ```
 
 | If you... | Go to |
@@ -69,6 +71,7 @@ flowchart LR
 | have a specific problem | [Decision guide](3-mechanisms/3.2-practice/3-decision-guide.md) |
 | are looking for ready-made skills | [Choosing a stack](4-stacks/4.2-practice/2-choosing-a-stack.md) |
 | want agents to do complete tasks | [Minimal factory](5-software-factory/5.2-practice/1-minimal-factory.md) |
+| want to protect a product | [Defense plan](7-integrations-defense/7.2-practice/2-defense-plan.md) |
 | only have 10 minutes | [Practices by phase](6-best-practices/6.2-practice/1-practices-by-phase.md) |
 | do not understand a word | [Glossary](6-best-practices/6.1-theory/2-glossary.md) |
 
@@ -131,6 +134,15 @@ What works, the evidence behind it, and how to evaluate what is new. → [Open m
 | 📖 **Theory** | [Evidence](6-best-practices/6.1-theory/1-evidence.md) · [Glossary](6-best-practices/6.1-theory/2-glossary.md) |
 | 🧪 **Practice** | [Practices by phase](6-best-practices/6.2-practice/1-practices-by-phase.md) · [Tool radar](6-best-practices/6.2-practice/2-tool-radar.md) |
 
+### 7. Integrations and defense
+
+How to connect the harness to monitoring, and protect products from other AIs. → [Open module](7-integrations-defense/README.md)
+
+| Block | Topics |
+|---|---|
+| 📖 **Theory** | [Integrations](7-integrations-defense/7.1-theory/1-integrations.md) · [Monitoring and awareness](7-integrations-defense/7.1-theory/2-monitoring-awareness.md) · [Threats from AI](7-integrations-defense/7.1-theory/3-ai-threats.md) · [Defense layers](7-integrations-defense/7.1-theory/4-defense-layers.md) |
+| 🧪 **Practice** | [Connect monitoring](7-integrations-defense/7.2-practice/1-connect-monitoring.md) · [Defense plan](7-integrations-defense/7.2-practice/2-defense-plan.md) · [Incident playbook](7-integrations-defense/7.2-practice/3-incident-playbook.md) · [Team awareness](7-integrations-defense/7.2-practice/4-team-awareness.md) |
+
 ## 🔄 How I evaluate a new tool
 
 I look for tools that are light, customizable, and compatible with the models I use. The complete method is in the
@@ -147,7 +159,8 @@ flowchart LR
 
 | Item | Status |
 |---|---|
-| Documentation for the six modules | ✅ Written |
+| Documentation for the seven modules | ✅ Written |
+| Connecting monitoring and testing the defense plan | ⏳ Pending |
 | Building the minimal factory on a real project | ⏳ Pending |
 | Comparing config profiles on a real project | ⏳ Pending |
 | Installing and testing the stacks | ⏳ Pending |
