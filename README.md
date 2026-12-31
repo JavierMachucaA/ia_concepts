@@ -85,7 +85,7 @@ How to configure what surrounds the model. → [Open module](2-harness/README.md
 | Block | Topics |
 |---|---|
 | 📖 **Theory** | [Landscape](2-harness/theory/2-harness-landscape.md) · [Configuration](2-harness/theory/3-configuration-principles.md) · [Permissions](2-harness/theory/4-permissions-security.md) · [Context](2-harness/theory/5-context-performance.md) · [Models](2-harness/theory/6-models-and-tuning.md) · [Performance](2-harness/theory/7-performance-patterns.md) |
-| 🧪 **Practice** | [5 config profiles](2-harness/practice/1-config-profiles.md) · [Exercises](2-harness/practice/2-exercises.md) · [Checklists and audit](2-harness/practice/3-checklists-audit.md) |
+| 🧪 **Practice** | [5 config profiles](2-harness/practice/1-config-profiles.md) · [Exercises](2-harness/practice/2-exercises.md) · [Checklists and audit](2-harness/practice/3-checklists-audit.md) · [Usage audit](2-harness/practice/4-usage-audit.md) · [Data privacy layer](2-harness/practice/5-data-privacy-layer.md) |
 
 ### 3. Mechanisms
 

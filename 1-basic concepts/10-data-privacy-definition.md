@@ -2,6 +2,7 @@
 
 > 📖 Brief definition — related: [Permissions and security](../2-harness/theory/4-permissions-security.md)
 > and the [local-models profile](../2-harness/practice/profiles/profile-local-models.md).
+> To apply it: [Data privacy layer](../2-harness/practice/5-data-privacy-layer.md).
 
 ## 📌 Definition
 

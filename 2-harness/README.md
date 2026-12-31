@@ -27,6 +27,8 @@ New here? Start with the short definition: [Harness (basic concepts)](../1-basic
 | 1 | [Config profiles](practice/1-config-profiles.md) | Choose and compare 5 documented setups |
 | 2 | [Exercises](practice/2-exercises.md) | Prove that your configuration works |
 | 3 | [Checklists and audit](practice/3-checklists-audit.md) | Keep it healthy over time |
+| 4 | [Usage audit](practice/4-usage-audit.md) | See what you really use, and give each tool a role |
+| 5 | [Data privacy layer](practice/5-data-privacy-layer.md) | Decide which data goes to which provider |
 
 ## 🗺️ Reading paths
 

@@ -10,6 +10,7 @@
 | `1-basic concepts`: puntos 1–6 | ✅ |
 | `1-basic concepts`: puntos 7–10 en archivo propio | ✅ Escrito y enlazado desde el README |
 | `2-harness` (teoría + práctica + 5 perfiles) | ✅ Escrito; perfiles sin probar en un proyecto real |
+| `2-harness/practice`: auditoría de uso y capa de privacidad | ✅ Escrito; configuración propuesta sin aplicar ni probar |
 | `3-mechanisms` (teoría + práctica) | ✅ Escrito |
 | `4-stacks` (teoría + práctica) | ✅ Escrito; ningún stack instalado |
 
@@ -28,4 +29,6 @@ Estrellas, versiones, precios, comandos de instalación y políticas de datos de
 
 ## Próximo paso
 
-1. Elegir un proyecto y comparar **Minimal** con otro perfil (`2-harness/practice/1-config-profiles.md`).
+1. Aplicar la capa de privacidad, un harness a la vez, y probarla con datos falsos (`2-harness/practice/5-data-privacy-layer.md`).
+2. Registrar 2 semanas de tareas por harness para medir utilidad (`2-harness/practice/4-usage-audit.md`).
+3. Elegir un proyecto y comparar **Minimal** con otro perfil (`2-harness/practice/1-config-profiles.md`).
