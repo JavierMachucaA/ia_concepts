@@ -1,0 +1,41 @@
+# 2 — 🛠️ Harness Module
+
+> 🎯 **Goal:** get more out of *any* model, task, and project by configuring what surrounds the model.
+> Tool-agnostic and **local-first**; cloud agents are out of scope.
+
+> 📜 **Motto:** *keep checking which harness is the lightest, the most customizable, and the most
+> compatible with your models.*
+
+New here? Start with the short definition: [Harness (basic concepts)](../1-basic%20concepts/6-harness-definition.md).
+
+## 📖 Theory
+
+| # | Topic | Question it answers |
+|---|---|---|
+| 1 | [What is a harness](theory/1-what-is-a-harness.md) | What happens between my prompt and the answer? |
+| 2 | [Landscape](theory/2-harness-landscape.md) | Which local harnesses exist, and how do they differ? |
+| 3 | [Configuration principles](theory/3-configuration-principles.md) | Where does each rule belong? |
+| 4 | [Permissions and security](theory/4-permissions-security.md) | What is really enforced? |
+| 5 | [Context and performance](theory/5-context-performance.md) | Why do long sessions get worse? |
+| 6 | [Models and tuning](theory/6-models-and-tuning.md) | Which model and effort for which task? |
+| 7 | [Performance patterns](theory/7-performance-patterns.md) | When do parallelism and subagents pay off? |
+
+## 🧪 Practice
+
+| # | Topic | Use it to |
+|---|---|---|
+| 1 | [Config profiles](practice/1-config-profiles.md) | Choose and compare 5 documented setups |
+| 2 | [Exercises](practice/2-exercises.md) | Prove that your configuration works |
+| 3 | [Checklists and audit](practice/3-checklists-audit.md) | Keep it healthy over time |
+
+## 🗺️ Reading paths
+
+```mermaid
+flowchart LR
+    A["Theory 1"] --> B["Theory 3 + 4"] --> C["Practice 1: pick a profile"]
+    C --> D["Practice 2: measure it"] --> E["Theory 5 + 6 + 7: tune it"]
+    E --> D
+```
+
+Related: [3-mechanisms](../3-mechanisms/README.md) (loop, tools, MCP, evals) ·
+[4-stacks](../4-stacks/README.md) (ready-made skill sets that run on a harness).
