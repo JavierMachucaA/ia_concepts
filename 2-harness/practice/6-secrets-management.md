@@ -24,14 +24,23 @@ flowchart LR
 **Do not write your own vault.** Encryption, access control, rotation, and audit are easy to get wrong. What is
 worth building is a **small wrapper** around an existing vault.
 
-| Option | Good for | ⚠️ Consider |
-|---|---|---|
-| **Password manager with CLI** (for example 1Password) | One person or a small team, local work | Paid; loads secrets only while a command runs, and masks them in its output [1] |
-| **Cloud vault** (for example Azure Key Vault) | Company apps that already use that cloud | Use managed identities, and one vault per app and environment [2] |
-| **PowerShell SecretManagement** | Simple scripts on Windows | Feature complete; no longer actively developed [3] |
-| **Own encrypted file** | ❌ Avoid | You become responsible for the security |
+The method does not depend on a product. Any tool works if it can:
 
-**Rule:** if the company already has an approved vault, use that one.
+- [ ] Encrypt the secrets when they are stored
+- [ ] Give them to **one process**, without writing them to a file
+- [ ] Separate development from production
+- [ ] Change or revoke access
+- [ ] Record who used what (essential for a team)
+
+**Two types, with open source examples:**
+
+| Type | Example | Good for | ⚠️ Consider |
+|---|---|---|---|
+| 📄 **Encrypted file** | [SOPS](https://github.com/getsops/sops) (MPL-2.0) + [age](https://github.com/FiloSottile/age) (BSD-3-Clause) | One person or a small team; no server | You must protect the key; no central access log |
+| 🏦 **Vault server** | [OpenBao](https://github.com/openbao/openbao) (MPL-2.0) | Teams, several apps, audit log [1] | You must operate it: backups, updates, availability |
+
+**Start with the encrypted file.** Move to a server when you need central access control or audit. If your
+organization already has an approved vault, use that one: the method is the same.
 
 ## 🧰 The wrapper: minimum design
 
@@ -46,7 +55,56 @@ A script such as `run-with-secrets <task>`:
 | Use development credentials | Have access to production |
 
 > ⚠️ **Why a fixed list?** If the agent can choose the command, it can ask the wrapper to print the variables.
-> Masking helps, but it is not a barrier: the value can be transformed before it is printed.
+> Some tools hide known values in the output, but that is not a barrier: the value can be transformed first.
+
+## 🧪 Example: SOPS + age
+
+> Based on the official documentation; **not tested here**. Try it first with fake values.
+
+**1. Create your key**, outside any project. On Windows, SOPS looks for it in `%AppData%\sops\age\keys.txt` [2]:
+
+```powershell
+New-Item -ItemType Directory -Force "$env:APPDATA\sops\age"
+age-keygen -o "$env:APPDATA\sops\age\keys.txt"
+```
+
+It shows a **public** key (`age1...`). The file contains the **private** key: never share it, and keep a safe backup.
+If you lose it, you lose the secrets.
+
+**2. Tell the project which key to use**, in `.sops.yaml`. Only the public key goes here:
+
+```yaml
+creation_rules:
+  - path_regex: secrets\.dev\.enc\.yaml$
+    age: age1_your_public_key
+```
+
+**3. Create the secrets** in your own terminal, not through the agent. SOPS opens your editor and saves the file encrypted:
+
+```powershell
+sops edit secrets.dev.enc.yaml
+```
+
+**4. Run with secrets.** `exec-env` gives them only to that process, without writing them to disk [3]. This is the wrapper,
+`run-with-secrets.ps1`:
+
+```powershell
+param([Parameter(Mandatory)][ValidateSet('test', 'dev')][string]$Task)
+
+$commands = @{ test = 'npm test'; dev = 'npm run dev' }
+sops exec-env secrets.dev.enc.yaml $commands[$Task]
+```
+
+**5. Close the direct path.** In each harness, block:
+
+| Block | Why |
+|---|---|
+| Reading the `sops/age` folder | It contains the private key |
+| `sops decrypt`, `sops edit`, and `sops exec-env` typed by the agent | They would skip the fixed list |
+| Editing `run-with-secrets.ps1` and `package.json` scripts without review | They decide what runs with the secrets |
+
+> ⚠️ **Limit:** the agent runs with your user, so these blocks reduce the risk but do not remove it. For stronger
+> protection, run the agent in a container or with another user that has no access to the key.
 
 ## 📏 Rules for the agent
 
@@ -77,9 +135,9 @@ These rules are guidance. The [permissions](5-data-privacy-layer.md) and the vau
 
 ## 📚 Sources
 
-1. 1Password — [op run](https://developer.1password.com/docs/cli/reference/commands/run/)
-2. Microsoft — [Azure Key Vault best practices](https://learn.microsoft.com/en-us/azure/key-vault/general/best-practices)
-3. Microsoft — [SecretManagement overview](https://learn.microsoft.com/en-us/powershell/utility-modules/secretmanagement/overview)
+1. OpenBao — [Audit devices](https://openbao.org/docs/audit/)
+2. SOPS — [age identities](https://github.com/getsops/docs/blob/main/content/en/docs/usage/identities/age/_index.md)
+3. SOPS — [Passing secrets to other processes](https://github.com/getsops/docs/blob/main/content/en/docs/usage/advanced/_index.md)
 4. [Gitleaks](https://github.com/gitleaks/gitleaks)
 5. OWASP — [Secrets management cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
 
