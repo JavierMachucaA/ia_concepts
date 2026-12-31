@@ -1,0 +1,132 @@
+<div align="center">
+
+# 🧠 AI Concepts
+
+**📖 Theory and 🧪 practice to get more out of AI agents on your own machine**
+
+🔓 *Software-agnostic: the ideas apply to any agent, model, or tool*
+
+[Basic concepts](1-basic%20concepts/README.md) ·
+[Harness](2-harness/README.md) ·
+[Mechanisms](3-mechanisms/README.md) ·
+[Stacks](4-stacks/README.md)
+
+</div>
+
+---
+
+## 📑 Contents
+
+- [📌 About](#-about)
+- [🎯 Scope](#-scope)
+- [🧭 Where to start](#-where-to-start)
+- [📁 Modules](#-modules)
+  - [1. Basic concepts](#1-basic-concepts)
+  - [2. Harness](#2-harness)
+  - [3. Mechanisms](#3-mechanisms)
+  - [4. Stacks](#4-stacks)
+- [🔄 How I evaluate a new tool](#-how-i-evaluate-a-new-tool)
+- [🚧 Status](#-status)
+- [📝 Notes](#-notes)
+
+---
+
+## 📌 About
+
+This is a theoretical and practical collection of what I have learned and done to **optimize how I use AI
+agents locally**.
+
+I am constantly looking for new tools and testing ideas to see what is useful for this workflow. This is where
+I write down what I find, so it is a **living document**, not a finished course.
+
+It is **software-agnostic**: the concepts do not depend on one product. When a specific tool appears, it is an
+example or a comparison, not a requirement.
+
+## 🎯 Scope
+
+| | Topic | Detail |
+|---|---|---|
+| ✅ | **Included** | Agents in any local harness (for example OpenCode, Claude Code, or Codex) that use models from any provider |
+| ⏸️ | **Not for now** | Running models locally. There is only a [reference profile](2-harness/practice/profiles/profile-local-models.md) |
+| 🚫 | **Out of scope** | Agents hosted in the cloud |
+
+## 🧭 Where to start
+
+```mermaid
+flowchart LR
+    A["1. Basic concepts"] --> B["2. Harness"] --> C["3. Mechanisms"] --> D["4. Stacks"]
+```
+
+| If you... | Go to |
+|---|---|
+| are new to AI agents | [Basic concepts](1-basic%20concepts/README.md) |
+| want to configure your agent | [Config profiles](2-harness/practice/1-config-profiles.md) |
+| have a specific problem | [Decision guide](3-mechanisms/practice/3-decision-guide.md) |
+| are looking for ready-made skills | [Choosing a stack](4-stacks/practice/2-choosing-a-stack.md) |
+
+## 📁 Modules
+
+> 📖 **Theory** = understand it · 🧪 **Practice** = apply it
+
+### 1. Basic concepts
+
+The foundations, with no prior knowledge needed. → [Open module](1-basic%20concepts/README.md)
+
+| Block | Topics |
+|---|---|
+| 📖 **Base of use** | [LLM](1-basic%20concepts/1-llm-definition.md) · [Prompting](1-basic%20concepts/2-prompting-definition.md) · [Hallucinations](1-basic%20concepts/3-hallucinations-definition.md) |
+| 📖 **How an agent works** | [Agents](1-basic%20concepts/4-agents-definition.md) · [Configuration files](1-basic%20concepts/5-agent-configuration-definition.md) · [Harness](1-basic%20concepts/6-harness-definition.md) |
+| 📖 **Practical complements** | [Context window](1-basic%20concepts/7-context-window-definition.md) · [Skills and subagents](1-basic%20concepts/8-skills-subagents-definition.md) · [Cost and security](1-basic%20concepts/9-cost-security-definition.md) · [Data privacy](1-basic%20concepts/10-data-privacy-definition.md) |
+
+### 2. Harness
+
+How to configure what surrounds the model. → [Open module](2-harness/README.md)
+
+| Block | Topics |
+|---|---|
+| 📖 **Theory** | [Landscape](2-harness/theory/2-harness-landscape.md) · [Configuration](2-harness/theory/3-configuration-principles.md) · [Permissions](2-harness/theory/4-permissions-security.md) · [Context](2-harness/theory/5-context-performance.md) · [Models](2-harness/theory/6-models-and-tuning.md) · [Performance](2-harness/theory/7-performance-patterns.md) |
+| 🧪 **Practice** | [5 config profiles](2-harness/practice/1-config-profiles.md) · [Exercises](2-harness/practice/2-exercises.md) · [Checklists and audit](2-harness/practice/3-checklists-audit.md) |
+
+### 3. Mechanisms
+
+The pieces that make an agent work, and when to use each one. → [Open module](3-mechanisms/README.md)
+
+| Block | Topics |
+|---|---|
+| 📖 **Theory** | [Agent loop](3-mechanisms/theory/1-agent-loop.md) · [Tools](3-mechanisms/theory/2-tools-function-calling.md) · [MCP](3-mechanisms/theory/3-mcp.md) · [RAG](3-mechanisms/theory/4-rag-embeddings.md) · [Evals](3-mechanisms/theory/5-evals.md) · [Caching and tokens](3-mechanisms/theory/6-caching-tokens.md) · [More](3-mechanisms/theory/7-more-mechanisms.md) |
+| 🧪 **Practice** | [Exercises](3-mechanisms/practice/1-exercises.md) · [Eval template](3-mechanisms/practice/2-eval-template.md) · [Decision guide](3-mechanisms/practice/3-decision-guide.md) |
+
+### 4. Stacks
+
+Ready-made sets of skills and rules that run on a harness. → [Open module](4-stacks/README.md)
+
+| Block | Topics |
+|---|---|
+| 📖 **Theory** | [What is a stack](4-stacks/theory/1-what-is-a-stack.md) · [pstack](4-stacks/theory/2-pstack.md) · [gstack](4-stacks/theory/3-gstack.md) · [mstack](4-stacks/theory/4-mstack.md) · [Karpathy guidelines](4-stacks/theory/5-karpathy-guidelines.md) · [tstack and others](4-stacks/theory/6-tstack-and-others.md) · [Comparison](4-stacks/theory/7-comparison.md) · [Compatibility](4-stacks/theory/8-compatibility.md) |
+| 🧪 **Practice** | [Installation](4-stacks/practice/1-installation.md) · [Choosing](4-stacks/practice/2-choosing-a-stack.md) · [Combining](4-stacks/practice/3-combining-stacks.md) · [Checklists](4-stacks/practice/4-checklists.md) |
+
+## 🔄 How I evaluate a new tool
+
+I look for tools that are light, customizable, and compatible with the models I use.
+
+```mermaid
+flowchart LR
+    A["Discover"] --> B["Understand"] --> C["Test on a<br/>real project"] --> D{"Does it help?"}
+    D -->|Yes| E["Adopt it"]
+    D -->|No| F["Discard it"]
+```
+
+## 🚧 Status
+
+| Item | Status |
+|---|---|
+| Documentation for the four modules | ✅ Written |
+| Comparing config profiles on a real project | ⏳ Pending |
+| Installing and testing the stacks | ⏳ Pending |
+
+Decisions and next steps are in [plan.md](plan.md) *(in Spanish)*.
+
+## 📝 Notes
+
+- Ratings in the tables are my own judgment, not benchmarks.
+- Versions, prices, and provider policies change quickly. Check the official source before you rely on them.
