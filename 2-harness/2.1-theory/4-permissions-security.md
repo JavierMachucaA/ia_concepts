@@ -77,7 +77,7 @@ Turn off what you do not need. In Claude Code: `DISABLE_TELEMETRY`, `DISABLE_ERR
 `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC` [3].
 
 > A "local" harness still sends your prompts and the files it reads to the model provider, unless the
-> **model** is also local. See the [local-models profile](../practice/profiles/profile-local-models.md).
+> **model** is also local. See the [local-models profile](../2.2-practice/2.2.1-profiles/profile-local-models.md).
 
 ## 📚 Sources
 

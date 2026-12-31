@@ -56,7 +56,7 @@ flowchart LR
 many files.
 
 GitHub's open source [Spec Kit](https://github.com/github/spec-kit) offers a similar flow: principles, specification,
-plan, tasks, and implementation [2]. You can also do it with [simple templates](../practice/2-templates.md).
+plan, tasks, and implementation [2]. You can also do it with [simple templates](../5.2-practice/2-templates.md).
 
 ## 📚 Sources
 

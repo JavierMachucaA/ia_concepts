@@ -44,7 +44,7 @@ flowchart TD
 ## 🧊 4. Keep the prefix stable
 
 Providers reuse the *beginning* of the context if it does not change. During a session, avoid adding
-tools or switching models without a reason. Details: [Caching and tokens](../../3-mechanisms/theory/6-caching-tokens.md).
+tools or switching models without a reason. Details: [Caching and tokens](../../3-mechanisms/3.1-theory/6-caching-tokens.md).
 
 ## 🪝 5. Automate what must not be forgotten
 
@@ -64,4 +64,4 @@ setting, it runs every time.
 1. OpenAI — [Codex subagents](https://developers.openai.com/codex/agent-configuration/subagents)
 2. Anthropic — [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
 
-➡️ Next: [Practice — config profiles](../practice/1-config-profiles.md)
+➡️ Next: [Practice — config profiles](../2.2-practice/1-config-profiles.md)

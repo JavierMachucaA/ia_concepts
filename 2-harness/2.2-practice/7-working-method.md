@@ -1,7 +1,7 @@
 # 7 — 🧭 Working Method: Read Less, Split, Test
 
-> The theory is in [Context](../theory/5-context-performance.md) and
-> [Performance patterns](../theory/7-performance-patterns.md). This page is the routine.
+> The theory is in [Context](../2.1-theory/5-context-performance.md) and
+> [Performance patterns](../2.1-theory/7-performance-patterns.md). This page is the routine.
 
 ```mermaid
 flowchart LR

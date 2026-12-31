@@ -51,7 +51,7 @@ example or a comparison, not a requirement.
 | | Topic | Detail |
 |---|---|---|
 | ✅ | **Included** | Agents in any local harness (for example OpenCode, Claude Code, or Codex) that use models from any provider |
-| ⏸️ | **Not for now** | Running models locally. There is only a [reference profile](2-harness/practice/profiles/profile-local-models.md) |
+| ⏸️ | **Not for now** | Running models locally. There is only a [reference profile](2-harness/2.2-practice/2.2.1-profiles/profile-local-models.md) |
 | 🚫 | **Out of scope** | Agents hosted in the cloud |
 
 ## 🧭 Where to start
@@ -65,12 +65,12 @@ flowchart LR
 | If you... | Go to |
 |---|---|
 | are new to AI agents | [Basic concepts](1-basic%20concepts/README.md) |
-| want to configure your agent | [Config profiles](2-harness/practice/1-config-profiles.md) |
-| have a specific problem | [Decision guide](3-mechanisms/practice/3-decision-guide.md) |
-| are looking for ready-made skills | [Choosing a stack](4-stacks/practice/2-choosing-a-stack.md) |
-| want agents to do complete tasks | [Minimal factory](5-software-factory/practice/1-minimal-factory.md) |
-| only have 10 minutes | [Practices by phase](6-best-practices/practice/1-practices-by-phase.md) |
-| do not understand a word | [Glossary](6-best-practices/theory/2-glossary.md) |
+| want to configure your agent | [Config profiles](2-harness/2.2-practice/1-config-profiles.md) |
+| have a specific problem | [Decision guide](3-mechanisms/3.2-practice/3-decision-guide.md) |
+| are looking for ready-made skills | [Choosing a stack](4-stacks/4.2-practice/2-choosing-a-stack.md) |
+| want agents to do complete tasks | [Minimal factory](5-software-factory/5.2-practice/1-minimal-factory.md) |
+| only have 10 minutes | [Practices by phase](6-best-practices/6.2-practice/1-practices-by-phase.md) |
+| do not understand a word | [Glossary](6-best-practices/6.1-theory/2-glossary.md) |
 
 ## 📁 Modules
 
@@ -92,8 +92,8 @@ How to configure what surrounds the model. → [Open module](2-harness/README.md
 
 | Block | Topics |
 |---|---|
-| 📖 **Theory** | [Landscape](2-harness/theory/2-harness-landscape.md) · [Configuration](2-harness/theory/3-configuration-principles.md) · [Permissions](2-harness/theory/4-permissions-security.md) · [Context](2-harness/theory/5-context-performance.md) · [Models](2-harness/theory/6-models-and-tuning.md) · [Performance](2-harness/theory/7-performance-patterns.md) |
-| 🧪 **Practice** | [5 config profiles](2-harness/practice/1-config-profiles.md) · [Exercises](2-harness/practice/2-exercises.md) · [Checklists and audit](2-harness/practice/3-checklists-audit.md) · [Usage audit](2-harness/practice/4-usage-audit.md) · [Data privacy layer](2-harness/practice/5-data-privacy-layer.md) · [Secrets](2-harness/practice/6-secrets-management.md) · [Working method](2-harness/practice/7-working-method.md) · [Bug registry](2-harness/practice/8-bug-registry.md) |
+| 📖 **Theory** | [Landscape](2-harness/2.1-theory/2-harness-landscape.md) · [Configuration](2-harness/2.1-theory/3-configuration-principles.md) · [Permissions](2-harness/2.1-theory/4-permissions-security.md) · [Context](2-harness/2.1-theory/5-context-performance.md) · [Models](2-harness/2.1-theory/6-models-and-tuning.md) · [Performance](2-harness/2.1-theory/7-performance-patterns.md) |
+| 🧪 **Practice** | [5 config profiles](2-harness/2.2-practice/1-config-profiles.md) · [Exercises](2-harness/2.2-practice/2-exercises.md) · [Checklists and audit](2-harness/2.2-practice/3-checklists-audit.md) · [Usage audit](2-harness/2.2-practice/4-usage-audit.md) · [Data privacy layer](2-harness/2.2-practice/5-data-privacy-layer.md) · [Secrets](2-harness/2.2-practice/6-secrets-management.md) · [Working method](2-harness/2.2-practice/7-working-method.md) · [Bug registry](2-harness/2.2-practice/8-bug-registry.md) |
 
 ### 3. Mechanisms
 
@@ -101,8 +101,8 @@ The pieces that make an agent work, and when to use each one. → [Open module](
 
 | Block | Topics |
 |---|---|
-| 📖 **Theory** | [Agent loop](3-mechanisms/theory/1-agent-loop.md) · [Tools](3-mechanisms/theory/2-tools-function-calling.md) · [MCP](3-mechanisms/theory/3-mcp.md) · [RAG](3-mechanisms/theory/4-rag-embeddings.md) · [Evals](3-mechanisms/theory/5-evals.md) · [Caching and tokens](3-mechanisms/theory/6-caching-tokens.md) · [More](3-mechanisms/theory/7-more-mechanisms.md) |
-| 🧪 **Practice** | [Exercises](3-mechanisms/practice/1-exercises.md) · [Eval template](3-mechanisms/practice/2-eval-template.md) · [Decision guide](3-mechanisms/practice/3-decision-guide.md) |
+| 📖 **Theory** | [Agent loop](3-mechanisms/3.1-theory/1-agent-loop.md) · [Tools](3-mechanisms/3.1-theory/2-tools-function-calling.md) · [MCP](3-mechanisms/3.1-theory/3-mcp.md) · [RAG](3-mechanisms/3.1-theory/4-rag-embeddings.md) · [Evals](3-mechanisms/3.1-theory/5-evals.md) · [Caching and tokens](3-mechanisms/3.1-theory/6-caching-tokens.md) · [More](3-mechanisms/3.1-theory/7-more-mechanisms.md) |
+| 🧪 **Practice** | [Exercises](3-mechanisms/3.2-practice/1-exercises.md) · [Eval template](3-mechanisms/3.2-practice/2-eval-template.md) · [Decision guide](3-mechanisms/3.2-practice/3-decision-guide.md) |
 
 ### 4. Stacks
 
@@ -110,8 +110,8 @@ Ready-made sets of skills and rules that run on a harness. → [Open module](4-s
 
 | Block | Topics |
 |---|---|
-| 📖 **Theory** | [What is a stack](4-stacks/theory/1-what-is-a-stack.md) · [pstack](4-stacks/theory/2-pstack.md) · [gstack](4-stacks/theory/3-gstack.md) · [mstack](4-stacks/theory/4-mstack.md) · [Karpathy guidelines](4-stacks/theory/5-karpathy-guidelines.md) · [tstack and others](4-stacks/theory/6-tstack-and-others.md) · [Comparison](4-stacks/theory/7-comparison.md) · [Compatibility](4-stacks/theory/8-compatibility.md) |
-| 🧪 **Practice** | [Installation](4-stacks/practice/1-installation.md) · [Choosing](4-stacks/practice/2-choosing-a-stack.md) · [Combining](4-stacks/practice/3-combining-stacks.md) · [Checklists](4-stacks/practice/4-checklists.md) |
+| 📖 **Theory** | [What is a stack](4-stacks/4.1-theory/1-what-is-a-stack.md) · [pstack](4-stacks/4.1-theory/2-pstack.md) · [gstack](4-stacks/4.1-theory/3-gstack.md) · [mstack](4-stacks/4.1-theory/4-mstack.md) · [Karpathy guidelines](4-stacks/4.1-theory/5-karpathy-guidelines.md) · [tstack and others](4-stacks/4.1-theory/6-tstack-and-others.md) · [Comparison](4-stacks/4.1-theory/7-comparison.md) · [Compatibility](4-stacks/4.1-theory/8-compatibility.md) |
+| 🧪 **Practice** | [Installation](4-stacks/4.2-practice/1-installation.md) · [Choosing](4-stacks/4.2-practice/2-choosing-a-stack.md) · [Combining](4-stacks/4.2-practice/3-combining-stacks.md) · [Checklists](4-stacks/4.2-practice/4-checklists.md) |
 
 ### 5. Software factory
 
@@ -119,8 +119,8 @@ How to build a system that turns requests into verified software. → [Open modu
 
 | Block | Topics |
 |---|---|
-| 📖 **Theory** | [What it is](5-software-factory/theory/1-what-is-a-software-factory.md) · [Autonomy levels](5-software-factory/theory/2-autonomy-levels.md) · [Specifications](5-software-factory/theory/3-specifications.md) · [Orchestration and verification](5-software-factory/theory/4-orchestration-verification.md) · [Risks and costs](5-software-factory/theory/5-risks-and-costs.md) |
-| 🧪 **Practice** | [Minimal factory](5-software-factory/practice/1-minimal-factory.md) · [Templates](5-software-factory/practice/2-templates.md) · [Checklists](5-software-factory/practice/3-checklists.md) |
+| 📖 **Theory** | [What it is](5-software-factory/5.1-theory/1-what-is-a-software-factory.md) · [Autonomy levels](5-software-factory/5.1-theory/2-autonomy-levels.md) · [Specifications](5-software-factory/5.1-theory/3-specifications.md) · [Orchestration and verification](5-software-factory/5.1-theory/4-orchestration-verification.md) · [Risks and costs](5-software-factory/5.1-theory/5-risks-and-costs.md) |
+| 🧪 **Practice** | [Minimal factory](5-software-factory/5.2-practice/1-minimal-factory.md) · [Templates](5-software-factory/5.2-practice/2-templates.md) · [Checklists](5-software-factory/5.2-practice/3-checklists.md) |
 
 ### 6. Best practices
 
@@ -128,13 +128,13 @@ What works, the evidence behind it, and how to evaluate what is new. → [Open m
 
 | Block | Topics |
 |---|---|
-| 📖 **Theory** | [Evidence](6-best-practices/theory/1-evidence.md) · [Glossary](6-best-practices/theory/2-glossary.md) |
-| 🧪 **Practice** | [Practices by phase](6-best-practices/practice/1-practices-by-phase.md) · [Tool radar](6-best-practices/practice/2-tool-radar.md) |
+| 📖 **Theory** | [Evidence](6-best-practices/6.1-theory/1-evidence.md) · [Glossary](6-best-practices/6.1-theory/2-glossary.md) |
+| 🧪 **Practice** | [Practices by phase](6-best-practices/6.2-practice/1-practices-by-phase.md) · [Tool radar](6-best-practices/6.2-practice/2-tool-radar.md) |
 
 ## 🔄 How I evaluate a new tool
 
 I look for tools that are light, customizable, and compatible with the models I use. The complete method is in the
-[Tool radar](6-best-practices/practice/2-tool-radar.md).
+[Tool radar](6-best-practices/6.2-practice/2-tool-radar.md).
 
 ```mermaid
 flowchart LR

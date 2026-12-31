@@ -1,6 +1,6 @@
 # 7 — 🪟 Context Window
 
-> 📖 Brief definition — the detail lives in [Context and performance](../2-harness/theory/5-context-performance.md).
+> 📖 Brief definition — the detail lives in [Context and performance](../2-harness/2.1-theory/5-context-performance.md).
 
 ## 📌 Definition
 

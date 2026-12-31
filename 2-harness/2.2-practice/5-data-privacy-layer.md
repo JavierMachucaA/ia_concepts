@@ -112,7 +112,7 @@ Each harness stores conversations on your disk, and they can contain secrets tha
 - [ ] Secrets are outside the project, and reading `.env` is blocked.
 - [ ] `git push` asks or is denied.
 - [ ] I know what each plugin, MCP server, and local proxy can see.
-- [ ] I tested the rules with **fake data** ([Secure profile](profiles/profile-secure.md)).
+- [ ] I tested the rules with **fake data** ([Secure profile](2.2.1-profiles/profile-secure.md)).
 
 ## 📚 Sources
 

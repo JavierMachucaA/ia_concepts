@@ -1,7 +1,7 @@
 # 9 — 💰 Cost and Security
 
-> 📖 Brief definition — the detail lives in [Caching and tokens](../3-mechanisms/theory/6-caching-tokens.md)
-> and [Permissions and security](../2-harness/theory/4-permissions-security.md).
+> 📖 Brief definition — the detail lives in [Caching and tokens](../3-mechanisms/3.1-theory/6-caching-tokens.md)
+> and [Permissions and security](../2-harness/2.1-theory/4-permissions-security.md).
 
 ## 📌 Definitions
 

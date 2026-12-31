@@ -9,11 +9,11 @@ Five documented starting points for **local** use. Pick one, measure it on your 
 
 | Profile | Best for | 💰 Cost | ⚡ Speed | 🔒 Safety | 🔧 Setup |
 |---|---|:---:|:---:|:---:|:---:|
-| 🪶 [Minimal](profiles/profile-minimal.md) | Learning, small projects, a baseline | Low | High | Medium | 5 min |
-| ⚖️ [Balanced](profiles/profile-balanced.md) | Daily work on a real project | Medium | Medium | Medium–high | 20 min |
-| 🚀 [Max performance](profiles/profile-max-performance.md) | Large codebases, many independent parts | High | High* | Medium | 45 min |
-| 🛡️ [Secure](profiles/profile-secure.md) | Client data, production, regulated work | Medium | Low | High | 30 min |
-| 🏠 [Local models](profiles/profile-local-models.md) | Code that cannot leave the machine | Hardware | Varies | High privacy | 60 min |
+| 🪶 [Minimal](2.2.1-profiles/profile-minimal.md) | Learning, small projects, a baseline | Low | High | Medium | 5 min |
+| ⚖️ [Balanced](2.2.1-profiles/profile-balanced.md) | Daily work on a real project | Medium | Medium | Medium–high | 20 min |
+| 🚀 [Max performance](2.2.1-profiles/profile-max-performance.md) | Large codebases, many independent parts | High | High* | Medium | 45 min |
+| 🛡️ [Secure](2.2.1-profiles/profile-secure.md) | Client data, production, regulated work | Medium | Low | High | 30 min |
+| 🏠 [Local models](2.2.1-profiles/profile-local-models.md) | Code that cannot leave the machine | Hardware | Varies | High privacy | 60 min |
 
 \* Only when the work can be split. Ratings and setup times are estimates.
 

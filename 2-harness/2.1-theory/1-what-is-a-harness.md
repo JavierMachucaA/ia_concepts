@@ -48,7 +48,7 @@ Two consequences:
 1. **The model never touches your computer.** It only *asks*; the harness executes. That is why
    permissions belong to the harness.
 2. **Everything in the context is sent again on each step.** A long rules file has a cost on every
-   turn, although [caching](../../3-mechanisms/theory/6-caching-tokens.md) lowers it.
+   turn, although [caching](../../3-mechanisms/3.1-theory/6-caching-tokens.md) lowers it.
 
 ## 📥 Example of load order (OpenCode) [2]
 

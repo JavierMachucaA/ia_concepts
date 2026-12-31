@@ -14,7 +14,7 @@ A **stack** (in this context) is a packaged way of working for an agent. It can 
 | 💻 Scripts | Verification that does not depend on the model |
 
 > "Stack" is an informal name, not a standard. The standard underneath is
-> [Agent Skills](../../3-mechanisms/theory/7-more-mechanisms.md), and that is why many stacks work in several harnesses.
+> [Agent Skills](../../3-mechanisms/3.1-theory/7-more-mechanisms.md), and that is why many stacks work in several harnesses.
 
 ## 🧱 Where it sits
 
@@ -53,6 +53,6 @@ Do not ask *"is it good?"*. Ask:
 
 > **"Does it do better than the same model with one clear sentence?"**
 
-Use the [eval template](../../3-mechanisms/practice/2-eval-template.md) to answer it.
+Use the [eval template](../../3-mechanisms/3.2-practice/2-eval-template.md) to answer it.
 
 ➡️ Next: [pstack](2-pstack.md)

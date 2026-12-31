@@ -73,7 +73,7 @@ A new session, preferably with another model, receives **only the spec and the d
 
 ### 7. Learn
 
-Each error that passed the checks creates an entry in the [bug registry](../../2-harness/practice/8-bug-registry.md) and,
+Each error that passed the checks creates an entry in the [bug registry](../../2-harness/2.2-practice/8-bug-registry.md) and,
 if possible, a new check.
 
 > ✅ **Done when:** an old error is detected automatically.

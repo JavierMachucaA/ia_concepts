@@ -102,7 +102,7 @@ Verification rate = 3 wrong ÷ 10 checked × 100 = 30%  ⚠️ high
 
 > ⚠️ These limits are a practical starting point of this guide, **not an official standard**. With 10
 > questions, one more or one fewer error can be luck. Lower is better: this rate counts *errors*.
-> To go further, see [Evals](../3-mechanisms/theory/5-evals.md).
+> To go further, see [Evals](../3-mechanisms/3.1-theory/5-evals.md).
 
 | 📊 Rate | 🚦 Meaning | 🛠️ What you do |
 |---|---|---|

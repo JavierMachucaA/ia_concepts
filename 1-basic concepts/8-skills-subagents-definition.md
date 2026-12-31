@@ -1,6 +1,6 @@
 # 8 — 🧩 Skills and Subagents
 
-> 📖 Brief definition — the detail lives in [More mechanisms](../3-mechanisms/theory/7-more-mechanisms.md).
+> 📖 Brief definition — the detail lives in [More mechanisms](../3-mechanisms/3.1-theory/7-more-mechanisms.md).
 
 ## 📌 Definitions
 

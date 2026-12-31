@@ -42,8 +42,8 @@ the whole session lifecycle.
 
 ## 🌉 Next
 
-📖 **Full module:** [2-harness](../2-harness/README.md) — `theory/` (concepts, landscape, performance) and
-`practice/` (documented config profiles to evaluate per project, all local).
+📖 **Full module:** [2-harness](../2-harness/README.md) — `2.1-theory/` (concepts, landscape, performance) and
+`2.2-practice/` (documented config profiles to evaluate per project, all local).
 
 ---
 

@@ -52,7 +52,7 @@ conclusion: **it depends, it is changing, and our own feeling is not a good meas
 
 - What happens after years of code written by agents. OpenAI says that it does not know either [11].
 - How much understanding a team loses.
-- Which harness is best for **your** case. Only [your own test](../../2-harness/practice/1-config-profiles.md) can tell.
+- Which harness is best for **your** case. Only [your own test](../../2-harness/2.2-practice/1-config-profiles.md) can tell.
 
 ## 📚 Sources
 

@@ -43,7 +43,7 @@ description: Writes release notes from Git history. Use when the user asks for a
 ## 🧠 Context engineering
 
 The step after prompt engineering: choosing *all* the information the model sees (rules, tools, history, data),
-not only the words of the request [2]. See [Context and performance](../../2-harness/theory/5-context-performance.md).
+not only the words of the request [2]. See [Context and performance](../../2-harness/2.1-theory/5-context-performance.md).
 
 ## 🪝 Hooks
 
@@ -63,7 +63,7 @@ on the model remembering. Example: format each edited file.
 - **Guardrail:** checks an input, action, or output, and can stop it.
 - **Sandbox:** isolates execution to limit the damage.
 
-See [Permissions and security](../../2-harness/theory/4-permissions-security.md).
+See [Permissions and security](../../2-harness/2.1-theory/4-permissions-security.md).
 
 ## 🧾 Structured outputs
 
@@ -89,4 +89,4 @@ Recording steps, tools, cost, and errors, in order to diagnose. Be careful: the 
 3. [A2A Protocol](https://a2a-protocol.org/latest/)
 4. Crush — [README, ACP section](https://github.com/charmbracelet/crush)
 
-➡️ Next: [Practice](../practice/1-exercises.md)
+➡️ Next: [Practice](../3.2-practice/1-exercises.md)

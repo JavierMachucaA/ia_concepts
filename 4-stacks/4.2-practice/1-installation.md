@@ -26,7 +26,7 @@
 
 ## 🪶 Karpathy guidelines
 
-**Recommended:** write [your own version](../theory/5-karpathy-guidelines.md#-your-own-version) in `AGENTS.md`. It
+**Recommended:** write [your own version](../4.1-theory/5-karpathy-guidelines.md#-your-own-version) in `AGENTS.md`. It
 works in every harness and avoids the license question.
 
 Claude Code plugin:

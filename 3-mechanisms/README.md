@@ -18,31 +18,31 @@ flowchart TB
 
 | # | Topic | In one sentence |
 |---|---|---|
-| 1 | [Agent loop](theory/1-agent-loop.md) | Think, act, observe, repeat |
-| 2 | [Tools and function calling](theory/2-tools-function-calling.md) | The model asks; your program executes |
-| 3 | [MCP](theory/3-mcp.md) | A standard plug for external tools and data |
-| 4 | [RAG and embeddings](theory/4-rag-embeddings.md) | Find the right pages before answering |
-| 5 | [Evals](theory/5-evals.md) | Tests for AI behavior |
-| 6 | [Caching and tokens](theory/6-caching-tokens.md) | Do not pay the full price for repeated text |
-| 7 | [More mechanisms](theory/7-more-mechanisms.md) | Skills, memory, hooks, structured outputs, A2A... |
+| 1 | [Agent loop](3.1-theory/1-agent-loop.md) | Think, act, observe, repeat |
+| 2 | [Tools and function calling](3.1-theory/2-tools-function-calling.md) | The model asks; your program executes |
+| 3 | [MCP](3.1-theory/3-mcp.md) | A standard plug for external tools and data |
+| 4 | [RAG and embeddings](3.1-theory/4-rag-embeddings.md) | Find the right pages before answering |
+| 5 | [Evals](3.1-theory/5-evals.md) | Tests for AI behavior |
+| 6 | [Caching and tokens](3.1-theory/6-caching-tokens.md) | Do not pay the full price for repeated text |
+| 7 | [More mechanisms](3.1-theory/7-more-mechanisms.md) | Skills, memory, hooks, structured outputs, A2A... |
 
 ## 🧪 Practice
 
 | # | Topic |
 |---|---|
-| 1 | [Exercises](practice/1-exercises.md) |
-| 2 | [Eval template](practice/2-eval-template.md) |
-| 3 | [Decision guide and checklists](practice/3-decision-guide.md) |
+| 1 | [Exercises](3.2-practice/1-exercises.md) |
+| 2 | [Eval template](3.2-practice/2-eval-template.md) |
+| 3 | [Decision guide and checklists](3.2-practice/3-decision-guide.md) |
 
 ## 🧭 I have this problem...
 
 | Problem | Look at |
 |---|---|
-| "It does not know my documents" | Direct files → then [RAG](theory/4-rag-embeddings.md) |
-| "It cannot reach my system" | [Tools](theory/2-tools-function-calling.md) → [MCP](theory/3-mcp.md) |
-| "I do not know if the change helped" | [Evals](theory/5-evals.md) |
-| "It is too expensive" | [Caching and tokens](theory/6-caching-tokens.md) |
-| "It never stops, or stops too soon" | [Agent loop](theory/1-agent-loop.md) |
-| "I explain the same procedure every time" | [Skills](theory/7-more-mechanisms.md) |
+| "It does not know my documents" | Direct files → then [RAG](3.1-theory/4-rag-embeddings.md) |
+| "It cannot reach my system" | [Tools](3.1-theory/2-tools-function-calling.md) → [MCP](3.1-theory/3-mcp.md) |
+| "I do not know if the change helped" | [Evals](3.1-theory/5-evals.md) |
+| "It is too expensive" | [Caching and tokens](3.1-theory/6-caching-tokens.md) |
+| "It never stops, or stops too soon" | [Agent loop](3.1-theory/1-agent-loop.md) |
+| "I explain the same procedure every time" | [Skills](3.1-theory/7-more-mechanisms.md) |
 
 Related: [2-harness](../2-harness/README.md) · [4-stacks](../4-stacks/README.md)

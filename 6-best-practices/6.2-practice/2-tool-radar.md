@@ -57,7 +57,7 @@ State: watch | trial | adopted | discarded     Date:        Review:
 | OpenCode | Harness | In use | Measure accepted tasks |
 | Pi | Harness | 🧪 Trial | Try it inside a container |
 | SOPS + age | Secrets | 👀 Watch | Test with fake values |
-| Spec Kit | Specifications | 👀 Watch | First, try the [simple templates](../../5-software-factory/practice/2-templates.md) |
+| Spec Kit | Specifications | 👀 Watch | First, try the [simple templates](../../5-software-factory/5.2-practice/2-templates.md) |
 | OpenBao | Secrets | 👀 Watch | Only if a team needs it |
 | [Stacks](../../4-stacks/README.md) | Skills | 👀 Watch | Choose one for a trial |
 

@@ -80,4 +80,4 @@ own tests, `/qa` tied at about twice the cost and `/design-review` lost, so both
 2. gstack — [README and results](https://github.com/garrytan/gstack)
 3. Anthropic — [Define success criteria](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
 
-🧪 Practice: [Eval template](../practice/2-eval-template.md) · ➡️ Next: [Caching and tokens](6-caching-tokens.md)
+🧪 Practice: [Eval template](../3.2-practice/2-eval-template.md) · ➡️ Next: [Caching and tokens](6-caching-tokens.md)

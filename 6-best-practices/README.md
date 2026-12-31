@@ -7,15 +7,15 @@
 
 | # | Topic | Question it answers |
 |---|---|---|
-| 1 | [Evidence](theory/1-evidence.md) | What is known, and how sure is it? |
-| 2 | [Glossary](theory/2-glossary.md) | What does this word mean? |
+| 1 | [Evidence](6.1-theory/1-evidence.md) | What is known, and how sure is it? |
+| 2 | [Glossary](6.1-theory/2-glossary.md) | What does this word mean? |
 
 ## 🧪 Practice
 
 | # | Topic | Use it to |
 |---|---|---|
-| 1 | [Practices by phase](practice/1-practices-by-phase.md) | Know what to do at each moment |
-| 2 | [Tool radar](practice/2-tool-radar.md) | Evaluate new tools without losing focus |
+| 1 | [Practices by phase](6.2-practice/1-practices-by-phase.md) | Know what to do at each moment |
+| 2 | [Tool radar](6.2-practice/2-tool-radar.md) | Evaluate new tools without losing focus |
 
 ## ⚡ If you only do five things
 

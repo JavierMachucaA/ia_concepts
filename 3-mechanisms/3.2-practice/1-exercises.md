@@ -4,7 +4,7 @@ Use a test project. None of these exercises needs real data.
 
 ## 1. 🔄 See the loop
 
-📖 [Agent loop](../theory/1-agent-loop.md)
+📖 [Agent loop](../3.1-theory/1-agent-loop.md)
 
 Ask: *"Find where the application starts and explain it in 3 lines."* Write down each step: what it thought,
 which tool it used, what it found.
@@ -23,7 +23,7 @@ Ask for the same small improvement twice:
 
 ## 3. 🔌 Connect one MCP server
 
-📖 [MCP](../theory/3-mcp.md)
+📖 [MCP](../3.1-theory/3-mcp.md)
 
 1. Measure the context of an empty session.
 2. Add **one** trusted server and restart.
@@ -34,7 +34,7 @@ Ask for the same small improvement twice:
 
 ## 4. 📚 Create a skill
 
-📖 [Skills](../theory/7-more-mechanisms.md)
+📖 [Skills](../3.1-theory/7-more-mechanisms.md)
 
 1. Choose something that you have explained at least 3 times.
 2. Create `.agents/skills/<name>/SKILL.md`. OpenCode reads this folder; for Claude Code use `.claude/skills/`.
@@ -44,7 +44,7 @@ Ask for the same small improvement twice:
 
 ## 5. 🔎 RAG without programming
 
-📖 [RAG](../theory/4-rag-embeddings.md)
+📖 [RAG](../3.1-theory/4-rag-embeddings.md)
 
 Put 5 documents in a folder and ask 5 questions; **one must have no answer** in the documents. Require the file
 name and an exact quote.
@@ -53,7 +53,7 @@ name and an exact quote.
 
 ## 6. ⚡ Calculate the saving
 
-📖 [Caching](../theory/6-caching-tokens.md)
+📖 [Caching](../3.1-theory/6-caching-tokens.md)
 
 With a 15,000-token prefix used 6 times, how much do you save with the 5-minute cache?
 

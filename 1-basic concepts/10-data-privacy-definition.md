@@ -1,8 +1,8 @@
 # 10 — 🔒 Data Privacy
 
-> 📖 Brief definition — related: [Permissions and security](../2-harness/theory/4-permissions-security.md)
-> and the [local-models profile](../2-harness/practice/profiles/profile-local-models.md).
-> To apply it: [Data privacy layer](../2-harness/practice/5-data-privacy-layer.md).
+> 📖 Brief definition — related: [Permissions and security](../2-harness/2.1-theory/4-permissions-security.md)
+> and the [local-models profile](../2-harness/2.2-practice/2.2.1-profiles/profile-local-models.md).
+> To apply it: [Data privacy layer](../2-harness/2.2-practice/5-data-privacy-layer.md).
 
 ## 📌 Definition
 

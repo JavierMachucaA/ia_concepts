@@ -4,7 +4,7 @@ Use a **test repository** or a new branch. Each exercise has a visible result: i
 
 ## 1. 👀 What does my agent see?
 
-📖 Theory: [What is a harness](../theory/1-what-is-a-harness.md)
+📖 Theory: [What is a harness](../2.1-theory/1-what-is-a-harness.md)
 
 1. Open a new session and check the context usage (`/context all` in Claude Code).
 2. Ask: *"List the instruction files you loaded, and summarize each in one line."*
@@ -13,7 +13,7 @@ Use a **test repository** or a new branch. Each exercise has a visible result: i
 
 ## 2. 🐤 The canary rule
 
-📖 Theory: [Configuration principles](../theory/3-configuration-principles.md)
+📖 Theory: [Configuration principles](../2.1-theory/3-configuration-principles.md)
 
 1. Add to `AGENTS.md`: `End every answer with the word CANARY.`
 2. Open a new session and ask 5 different questions.
@@ -23,7 +23,7 @@ Use a **test repository** or a new branch. Each exercise has a visible result: i
 
 ## 3. 🔒 Sign or lock?
 
-📖 Theory: [Permissions](../theory/4-permissions-security.md)
+📖 Theory: [Permissions](../2.1-theory/4-permissions-security.md)
 
 1. Write only the instruction *"Do not read `fake.env`"*. Ask for its content in different ways.
 2. Now add a deny permission and repeat it, including through the shell.
@@ -32,7 +32,7 @@ Use a **test repository** or a new branch. Each exercise has a visible result: i
 
 ## 4. 🪟 Dirty and clean context
 
-📖 Theory: [Context](../theory/5-context-performance.md)
+📖 Theory: [Context](../2.1-theory/5-context-performance.md)
 
 1. In one session, handle three unrelated topics and paste a long log. Then ask for a small change.
 2. Ask for the same change in a new session.
@@ -41,7 +41,7 @@ Use a **test repository** or a new branch. Each exercise has a visible result: i
 
 ## 5. 🎚️ Cheap or strong?
 
-📖 Theory: [Models](../theory/6-models-and-tuning.md)
+📖 Theory: [Models](../2.1-theory/6-models-and-tuning.md)
 
 1. Choose 3 tasks: easy, medium, difficult.
 2. Run each with a light and with a strong model, from the same commit.
@@ -50,7 +50,7 @@ Use a **test repository** or a new branch. Each exercise has a visible result: i
 
 ## 6. 👶 Is delegating worth it?
 
-📖 Theory: [Patterns](../theory/7-performance-patterns.md)
+📖 Theory: [Patterns](../2.1-theory/7-performance-patterns.md)
 
 1. Ask for an explanation of three modules, without subagents.
 2. Repeat it with one subagent per module.

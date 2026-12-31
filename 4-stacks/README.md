@@ -12,23 +12,23 @@ top of** a harness; it does not replace it.
 
 | # | Topic | Lens |
 |---|---|---|
-| 1 | [What is a stack](theory/1-what-is-a-stack.md) | The concept |
-| 2 | [pstack](theory/2-pstack.md) | 🔬 Engineering rigor |
-| 3 | [gstack](theory/3-gstack.md) | 🚢 Product, review, and release |
-| 4 | [mstack](theory/4-mstack.md) | ⚖️ Verdicts from scripts |
-| 5 | [Karpathy guidelines](theory/5-karpathy-guidelines.md) | 🪶 Minimalism |
-| 6 | [tstack and others](theory/6-tstack-and-others.md) | 🔁 Pull requests |
-| 7 | [Comparison](theory/7-comparison.md) | All of them, side by side |
-| 8 | [Compatibility](theory/8-compatibility.md) | With each other and with the other modules |
+| 1 | [What is a stack](4.1-theory/1-what-is-a-stack.md) | The concept |
+| 2 | [pstack](4.1-theory/2-pstack.md) | 🔬 Engineering rigor |
+| 3 | [gstack](4.1-theory/3-gstack.md) | 🚢 Product, review, and release |
+| 4 | [mstack](4.1-theory/4-mstack.md) | ⚖️ Verdicts from scripts |
+| 5 | [Karpathy guidelines](4.1-theory/5-karpathy-guidelines.md) | 🪶 Minimalism |
+| 6 | [tstack and others](4.1-theory/6-tstack-and-others.md) | 🔁 Pull requests |
+| 7 | [Comparison](4.1-theory/7-comparison.md) | All of them, side by side |
+| 8 | [Compatibility](4.1-theory/8-compatibility.md) | With each other and with the other modules |
 
 ## 🧪 Practice
 
 | # | Topic |
 |---|---|
-| 1 | [Installation](practice/1-installation.md) |
-| 2 | [Choosing a stack](practice/2-choosing-a-stack.md) |
-| 3 | [Combining stacks](practice/3-combining-stacks.md) |
-| 4 | [Checklists](practice/4-checklists.md) |
+| 1 | [Installation](4.2-practice/1-installation.md) |
+| 2 | [Choosing a stack](4.2-practice/2-choosing-a-stack.md) |
+| 3 | [Combining stacks](4.2-practice/3-combining-stacks.md) |
+| 4 | [Checklists](4.2-practice/4-checklists.md) |
 
 ## ⚡ Quick answer
 

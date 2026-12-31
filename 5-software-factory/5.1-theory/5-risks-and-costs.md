@@ -37,8 +37,8 @@ agents [4]:
 | ASI09 | Human trust exploitation | A convincing explanation of a bad change |
 | ASI10 | Rogue agents | It acts outside its objective |
 
-Basic protection: the [Data privacy layer](../../2-harness/practice/5-data-privacy-layer.md) and
-[Secrets management](../../2-harness/practice/6-secrets-management.md).
+Basic protection: the [Data privacy layer](../../2-harness/2.2-practice/5-data-privacy-layer.md) and
+[Secrets management](../../2-harness/2.2-practice/6-secrets-management.md).
 
 ## 💰 What it costs
 
@@ -75,4 +75,4 @@ In those cases, a good [harness](../../2-harness/README.md) at level 2 or 3 is e
 5. Anthropic — [Building a C compiler with parallel Claudes](https://www.anthropic.com/engineering/building-c-compiler)
 6. Simon Willison — [How StrongDM's AI team build serious software without even looking at the code](https://simonwillison.net/2026/Feb/7/software-factory/)
 
-➡️ Next: [Practice — minimal factory](../practice/1-minimal-factory.md)
+➡️ Next: [Practice — minimal factory](../5.2-practice/1-minimal-factory.md)

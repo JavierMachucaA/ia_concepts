@@ -41,7 +41,7 @@ hooks and harness-specific functions may not work.
 | Module | Connection |
 |---|---|
 | [1 — Basic concepts](../../1-basic%20concepts/README.md) | A stack packages skills, rules, and subagents |
-| [2 — Harness](../../2-harness/README.md) | Install it on a [profile](../../2-harness/practice/1-config-profiles.md) that is already stable |
+| [2 — Harness](../../2-harness/README.md) | Install it on a [profile](../../2-harness/2.2-practice/1-config-profiles.md) that is already stable |
 | [3 — Mechanisms](../../3-mechanisms/README.md) | It uses the loop, skills, and hooks; evals tell you if it helps |
 
 | Harness profile | Stack that fits |
@@ -52,4 +52,4 @@ hooks and harness-specific functions may not work.
 | 🛡️ Secure | Karpathy, or reviewed individual skills |
 | 🏠 Local models | Karpathy; large stacks can overload a small context |
 
-➡️ Next: [Practice — installation](../practice/1-installation.md)
+➡️ Next: [Practice — installation](../4.2-practice/1-installation.md)

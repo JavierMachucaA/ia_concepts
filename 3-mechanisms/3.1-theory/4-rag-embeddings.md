@@ -45,7 +45,7 @@ flowchart TD
 
 In 2024, Anthropic suggested including the whole knowledge base in the prompt when it was under 200,000 tokens,
 about 500 pages [1]. It is a reference point: a large context also has a cost and can suffer
-[context rot](../../2-harness/theory/5-context-performance.md).
+[context rot](../../2-harness/2.1-theory/5-context-performance.md).
 
 ## 💥 Common failures
 
